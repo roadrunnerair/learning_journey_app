@@ -1,0 +1,11 @@
+<% content_for :title, "New learning record" %>
+
+<h1>New learning record</h1>
+
+<%= render "form", learning_record: @learning_record %>
+
+<br>
+
+<div>
+  <%= link_to "Back to learning records", learning_records_path %>
+</div>

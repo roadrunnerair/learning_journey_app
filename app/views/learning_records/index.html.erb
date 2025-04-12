@@ -1,0 +1,18 @@
+<h1 class="text-3xl font-bold text-blue-600 mb-4">Learning Records</h1>
+
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Learning records" %>
+
+<h1>Learning records</h1>
+
+<div id="learning_records">
+  <% @learning_records.each do |learning_record| %>
+    <%= render learning_record %>
+    <p>
+      <%= link_to "Show this learning record", learning_record %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New learning record", new_learning_record_path %>

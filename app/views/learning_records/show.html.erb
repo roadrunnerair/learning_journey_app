@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @learning_record %>
+
+<div>
+  <%= link_to "Edit this learning record", edit_learning_record_path(@learning_record) %> |
+  <%= link_to "Back to learning records", learning_records_path %>
+
+  <%= button_to "Destroy this learning record", @learning_record, method: :delete %>
+</div>
